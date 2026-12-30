@@ -1,0 +1,652 @@
+{
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "echo Static site ready",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/industry-portfolios/clean-life",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/clean-life.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/assets/industry-captures/clean-life/:path*",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/nkari-real-estate",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/nkari-real-estate.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/forma-health",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/forma-health.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/4ocean",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/4ocean.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/moss-ball-pets",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/moss-ball-pets.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/fleur-du-mal",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/fleur-du-mal.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/roostiq-bar",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/roostiq-bar.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/xigera-safari-lodge",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/xigera-safari-lodge.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/populus-seattle",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/populus-seattle.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/miraval-resorts",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/miraval-resorts.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/rural-habitat",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/rural-habitat.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/birth-control-care-center",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/birth-control-care-center.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/d-k-books",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/d-k-books.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/bellori-couture",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/bellori-couture.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/respire-usa",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/respire-usa.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/chamberlain-coffee",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/chamberlain-coffee.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/wwex",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios/wwex.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies/three-nails-one-cross.html",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies/three-nails-one-cross",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/automation.html",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/automation",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/digital-planners.html",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/digital-planners",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/content-video.html",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/content-video",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/virtual-assistance.html",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/virtual-assistance",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/social-post-design.html",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/social-post-design",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/social-media-management.html",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/additional-portfolios/social-media-management",
+      "destination": "/additional-services",
+      "permanent": false
+    },
+    {
+      "source": "/industry-portfolios",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/industry-portfolios.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/industry-portfolios/park-lane-copenhagen",
+      "destination": "/industry-portfolios",
+      "permanent": true
+    },
+    {
+      "source": "/portal",
+      "destination": "/admin",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "oyeola-web.vercel.app"
+        }
+      ],
+      "destination": "https://www.oyeolaonline.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/operations-check",
+      "destination": "/operations",
+      "permanent": true
+    },
+    {
+      "source": "/operations-check.html",
+      "destination": "/operations",
+      "permanent": true
+    },
+    {
+      "source": "/workflow-check",
+      "destination": "/operations",
+      "permanent": true
+    },
+    {
+      "source": "/workflow-check.html",
+      "destination": "/operations",
+      "permanent": true
+    },
+    {
+      "source": "/demos",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demos.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/smart-match",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/smart-match.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/configure",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/configure.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/operations-demo",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/operations-demo.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/planner-demo",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/planner-demo.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-wedding",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-wedding.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-ecommerce",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-ecommerce.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-travel",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-travel.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-real-estate",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-real-estate.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-hospitality",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-hospitality.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-beauty",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-beauty.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-therapy",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-therapy.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-professional-services",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-professional-services.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-home-services",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-home-services.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-education",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-education.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-saas",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-saas.html",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-nonprofit",
+      "destination": "/showroom",
+      "permanent": true
+    },
+    {
+      "source": "/demo-nonprofit.html",
+      "destination": "/showroom",
+      "permanent": true
+    }
+  ],
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/css/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/video/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/automations/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/js/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/showroom/modu-atelier/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/showroom/kindred-pet/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/showroom/stillform/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/showroom/arc-and-acre/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/showroom/common-ground/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/showroom/fieldnote-books/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/showroom/preview-:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/seo-plan",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
+      "source": "/admin/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/blog/:slug",
+      "destination": "/api/blog-page?slug=:slug"
+    },
+    {
+      "source": "/blog-sitemap.xml",
+      "destination": "/api/blog-sitemap"
+    }
+  ],
+  "functions": {
+    "api/website-check.js": {
+      "maxDuration": 60
+    }
+  }
+}

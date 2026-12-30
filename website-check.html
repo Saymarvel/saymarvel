@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free Booking Website Checker | Oyeola</title><link rel="preload" href="/assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><meta name="description" content="Free booking website checker: 15 checks on speed, booking, prices, reviews and more, with fixes for your type of business. Results in seconds."><link rel="canonical" href="https://www.oyeolaonline.com/website-check"><link rel="icon" href="assets/logos/favicon.svg"><link rel="stylesheet" href="assets/css/styles.css?v=20261018-footer1"><script>try{document.documentElement.dataset.theme=localStorage.getItem('oyeola-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){document.documentElement.dataset.theme='dark'}</script><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oyeola Web">
+<meta property="og:title" content="Free Booking Website Checker | Oyeola">
+<meta property="og:description" content="Free booking website checker: 15 checks on speed, booking, prices, reviews and more, with fixes for your type of business. Results in seconds.">
+<meta property="og:url" content="https://www.oyeolaonline.com/website-check">
+<meta property="og:image" content="https://oyeola-web.vercel.app/assets/logos/icon-512.png">
+<meta property="og:image:alt" content="Oyeola Web brand logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Booking Website Checker | Oyeola">
+<meta name="twitter:description" content="Free booking website checker: 15 checks on speed, booking, prices, reviews and more, with fixes for your type of business. Results in seconds."><link rel="stylesheet" href="assets/css/cinema.css?v=20270101"><link rel="stylesheet" href="assets/css/website-checker.css?v=20261228c"></head><body data-page="website-check" class="chk-page"><header class="site-header"></header><main>
+<section class="section"><div class="container form-shell"><div class="form-intro"><p class="eyebrow">Free booking website checker</p><h1 class="display">Is your website losing you bookings?</h1><p>Enter your website and we check 15 things that turn visitors into bookings: speed, booking, prices, reviews and more. You see your score here in about 20 seconds, with the fixes that matter most for your type of business.</p></div>
+<form class="chk-form" id="chk-form" novalidate>
+<div class="chk-field"><label for="chk-site">Your website</label><input id="chk-site" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" required></div>
+<div class="chk-field"><label for="chk-industry">Your business</label><select id="chk-industry" name="industry" required><option value="">Choose one</option></select></div>
+<div class="chk-field"><label for="chk-email">Your email, for the full report</label><input id="chk-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@yourbusiness.com" required></div>
+<input class="chk-trap" name="company_fax" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Check my website</button>
+<p class="chk-msg" id="chk-status" role="status" aria-live="polite"></p>
+<p class="news-small" style="font-size:13px;opacity:.85">You’ll also join my newsletter: short tips on getting more bookings. Unsubscribe any time. <a href="privacy">Privacy</a></p>
+</form>
+<section class="chk-report" id="chk-report" hidden></section>
+</div></section>
+</main><footer class="footer"></footer><script src="assets/js/site.js?v=20261230"></script><script src="assets/js/website-checker.js?v=20261228"></script>
+<script>
+(() => {
+  const C = window.oyeolaChecker, form = document.getElementById('chk-form'), status = document.getElementById('chk-status'), report = document.getElementById('chk-report');
+  const select = form.elements.industry;
+  C.INDUSTRIES.forEach(([v, l]) => select.append(new Option(l, v)));
+  const show = (r, fromPopup) => {
+    const label = (C.INDUSTRIES.find(i => i[0] === r.industry) || [, 'your business'])[1];
+    report.hidden = false;
+    report.innerHTML = `
+      <div class="chk-summary">${C.ring(r.score, 120)}<div><p class="eyebrow">${C.esc(r.website)} · ${C.esc(label)}</p><h2>${C.esc(C.verdict(r.score))}</h2>${fromPopup ? '<p>These are the results from your check.</p>' : ''}</div></div>
+      <div class="chk-box"><h3>Fix these first</h3>${C.fixes(r.fixes)}</div>
+      <div class="chk-box"><h3>All 15 checks</h3>${C.rows(r.checks)}</div>
+      <div class="chk-box"><h3>Want these fixed for you?</h3><p>Get a free video review of your site, with the changes that would bring in the most bookings.</p><a class="btn" href="contact">Ask for a free video review</a></div>`;
+    report.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  try { const saved = JSON.parse(sessionStorage.getItem('oyeola-check') || 'null'); if (saved && saved.checks) { show(saved, true); form.elements.website.value = saved.website || ''; select.value = saved.industry || ''; } } catch (e) {}
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const { website, industry, email, company_fax: trap } = form.elements;
+    form.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
+    const bad = (el, msg) => { el.setAttribute('aria-invalid', 'true'); status.textContent = msg; el.focus(); };
+    if (!website.value.trim()) return bad(website, 'Please enter your website address.');
+    if (!industry.value) return bad(industry, 'Please choose your type of business.');
+    if (!C.emailOk(email.value.trim())) return bad(email, 'Please check your email address.');
+    const button = form.querySelector('button'); button.disabled = true;
+    status.innerHTML = '<span class="chk-loading"><span class="chk-spin"></span>Checking your website. This takes about 20 seconds…</span>';
+    try {
+      const r = await C.run(website.value.trim(), industry.value, trap.value);
+      if (trap.value) { status.textContent = ''; return; }
+      try { sessionStorage.setItem('oyeola-check', JSON.stringify(r)); } catch (e) {}
+      C.save(email.value.trim(), r, 'website-check page');
+      status.textContent = 'Done. Your full report is on its way by email.';
+      show(r, false);
+    } catch (error) {
+      status.textContent = error.message;
+    } finally { button.disabled = false; }
+  });
+})();
+</script></body></html>
